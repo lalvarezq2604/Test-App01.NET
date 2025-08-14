@@ -40,6 +40,7 @@ public class RoleInsertRequest
 {
     public string Name { get; set; } = string.Empty;
     public bool Active { get; set; }
+    public string InternalId { get; set; } = string.Empty;
     public bool IsSystem { get; set; }
     public DateTime CurrentDate { get; set; }
 }
@@ -50,6 +51,7 @@ public class RoleUpdateRequest
 {
     public int RoleId { get; set; }
     public string Name { get; set; } = string.Empty;
+    public string InternalId { get; set; } = string.Empty;
     public bool Active { get; set; }
     public bool IsSystem { get; set; }
     public DateTime CurrentDate { get; set; }

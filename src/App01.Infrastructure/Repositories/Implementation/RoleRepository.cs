@@ -14,6 +14,7 @@ public class RoleRepository(
             DynamicParameters prms = new();
 
             prms.Add("@Name", request.Name, DbType.String, ParameterDirection.Input);
+            prms.Add("@InternalId", request.InternalId, DbType.String, ParameterDirection.Input);
             prms.Add("@Active", request.Active, DbType.Boolean, ParameterDirection.Input);
             prms.Add("@IsSystem", request.IsSystem, DbType.Boolean, ParameterDirection.Input);
             prms.Add("@CurrentDate", request.CurrentDate, DbType.DateTime, ParameterDirection.Input);
@@ -119,6 +120,7 @@ public class RoleRepository(
 
             prms.Add("@RoleId", request.RoleId, DbType.Int32, ParameterDirection.Input);
             prms.Add("@Name", request.Name, DbType.String, ParameterDirection.Input);
+            prms.Add("@InternalId", request.InternalId, DbType.String, ParameterDirection.Input);
             prms.Add("@Active", request.Active, DbType.Boolean, ParameterDirection.Input);
             prms.Add("@IsSystem", request.IsSystem, DbType.Boolean, ParameterDirection.Input);
             prms.Add("@CurrentDate", request.CurrentDate, DbType.DateTime, ParameterDirection.Input);

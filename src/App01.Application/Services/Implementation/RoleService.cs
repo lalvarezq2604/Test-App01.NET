@@ -24,6 +24,7 @@ public class RoleService(
             {
                 Active = request.Active,
                 Name = request.Name,
+                InternalId = request.InternalId,
                 IsSystem = request.IsSystem,
                 CurrentDate = _date.GetDate()
             };
@@ -98,6 +99,7 @@ public class RoleService(
                 RoleId = request.Id,
                 Active = request.Active,
                 Name = request.Name,
+                InternalId = request.InternalId,
                 IsSystem = request.IsSystem,
                 CurrentDate = _date.GetDate()
             };
